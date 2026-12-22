@@ -9,7 +9,7 @@ interface PlansModalProps {
 }
 
 export const PlansModal: React.FC<PlansModalProps> = ({ onClose, userEmail, userId }) => {
-  const adminPhone = '853691613'; 
+  const adminPhone = ''; 
 
   const handlePayPlan = (planName: string, price: number) => {
     const msg = `Olá Admin! Quero contratar o plano: *${planName}* (${price}MT).\n\nMeu Email: ${userEmail}\nMeu ID: ${userId}\n\nComo faço o pagamento (M-Pesa/e-Mola)?`;
